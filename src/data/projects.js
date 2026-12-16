@@ -29,7 +29,7 @@ export const projects = [
   description:
     'A responsive hotel website showcasing hotel properties, destinations, and an attractive browsing experience.',
   technologies: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS'],
-  image: '/images/leelaproject.png',
+  image: `${import.meta.env.BASE_URL}images/leelaproject.png`,
   previewVariant: 'hospitality',
   githubUrl: 'https://github.com/tthiruppathi696/leela_Web_site.git',
   liveUrl: 'https://tthiruppathi696.github.io/leela_Web_site/',
