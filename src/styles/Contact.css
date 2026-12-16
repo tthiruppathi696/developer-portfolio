@@ -1,0 +1,29 @@
+.contact { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem 1.5rem; }
+.contact__info { grid-column: 1 / 5; display: grid; gap: 2rem; align-content: start; }
+.contact__note { color: var(--text-2); max-width: 22rem; }
+.contact__channels li { display: grid; gap: 0.3rem; padding: 1rem 0; border-top: 1px solid var(--border); font-size: 0.95rem; word-break: break-word; }
+.contact__channels li:last-child { border-bottom: 1px solid var(--border); }
+.contact__email { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.contact__copy { display: inline-grid; place-items: center; width: 1.9rem; height: 1.9rem; background: none; border: 1px solid var(--border); border-radius: 50%; color: var(--text-2); cursor: pointer; transition: color 0.3s, border-color 0.3s; }
+.contact__copy:hover { color: var(--accent); border-color: var(--accent); }
+
+.contact__form { grid-column: 6 / 13; display: grid; gap: 1.75rem; }
+.field { display: grid; gap: 0.3rem; }
+.field label { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-2); }
+.field input, .field textarea {
+  width: 100%; padding: 0.7rem 0; background: transparent; border: 0; border-bottom: 1px solid var(--border);
+  border-radius: 0; font-size: 1.05rem; resize: vertical; transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.field input::placeholder, .field textarea::placeholder { color: var(--text-2); opacity: 0.6; }
+.field input:focus, .field textarea:focus { outline: none; border-bottom-color: var(--accent); box-shadow: 0 1px 0 0 var(--accent); }
+.field [aria-invalid='true'] { border-bottom-color: #d9776b; }
+.field__error { font-size: 0.8rem; color: #d9776b; }
+
+.contact__status { display: grid; gap: 0.2rem; padding: 0.9rem 1.1rem; border-left: 2px solid var(--accent); background: var(--surface); font-size: 0.9rem; }
+.contact__status--success { border-left-color: #6fb98f; }
+.contact__status--error { border-left-color: #d9776b; }
+
+@media (max-width: 860px) {
+  .contact__info, .contact__form { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) { .contact__form .btn { width: 100%; justify-content: center; } }
