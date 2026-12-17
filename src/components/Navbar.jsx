@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Sun, Moon } from 'lucide-react';
 import { profile } from '../data/profile';
 import '../styles/Navbar.css';
 
@@ -13,7 +13,7 @@ const NAV_ITEMS = [
   { id: 'contact', label: 'Contact' },
 ];
 
-export default function Navbar({ activeSection }) {
+export default function Navbar({ activeSection, theme, onToggleTheme }) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -62,6 +62,16 @@ export default function Navbar({ activeSection }) {
         </nav>
 
         <div className="navbar__actions">
+          <button
+            type="button"
+            className="navbar__btn"
+            onClick={onToggleTheme}
+            aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+            title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+          >
+            {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
+
           <button
             type="button"
             className="navbar__btn navbar__menu"
