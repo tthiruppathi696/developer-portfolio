@@ -1,8 +1,4 @@
-/**
- * Technical skills data grouped by category.
- * Update items here to add, remove, or reorder skills without changing component code.
- * Icon keys are mapped to react-icons / lucide-react inside Skills.jsx.
- */
+
 export const skillCategories = [
   {
     id: 'programming',
@@ -35,7 +31,7 @@ export const skillCategories = [
     accent: 'emerald',
     items: [
       { name: 'Spring Boot', icon: 'springboot' },
-      { name: 'Django', icon: 'django' },
+      { name: 'Nodejs', icon: 'nodejs' },
       { name: 'REST APIs', icon: 'api' },
     ],
   },
