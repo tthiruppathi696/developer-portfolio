@@ -73,7 +73,7 @@ export const profile = {
     skillsSummary: [
       { label: 'Programming', value: 'Java, Python, JavaScript, C' },
       { label: 'Frontend', value: 'HTML5, CSS3, React.js, Tailwind CSS' },
-      { label: 'Backend & APIs', value: 'Spring Boot, Django, REST APIs' },
+      { label: 'Backend & APIs', value: 'Spring Boot, Nodejs, REST APIs' },
       { label: 'Databases & Tools', value: 'MySQL, PostgreSQL, Git, GitHub, VS Code, Postman, XAMPP' },
     ],
   },

@@ -37,7 +37,7 @@ export default function Hero({ resumeAvailable }) {
             <dl>
               <div><dt className="label">Based in</dt><dd>{contact.location}</dd></div>
               <div><dt className="label">Focus</dt><dd>React · Java · Python</dd></div>
-              <div><dt className="label">Stack</dt><dd>Spring Boot, Django, REST APIs</dd></div>
+              <div><dt className="label">Stack</dt><dd>Node.js, Spring Boot, REST APIs</dd></div>
             </dl>
           </aside>
 
